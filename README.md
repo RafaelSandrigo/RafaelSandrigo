@@ -1,6 +1,6 @@
 # Rafael Sandrigo
 
-Fala pessoal, eu sou o Rafael, sou de Birigui/SP e gosto de construir coisas que resolvem problemas de verdade, seja no meu dia a dia ou no de outras pessoas. Sou filho de produtor orgânico e cresci perto do campo, então muita ideia minha acaba juntando tecnologia com o agro. Hoje curso Ciência de Dados na UNIVESP e ADS no UniSALESIANO, e no tempo livre fico mexendo no meu homelab, participando de hackathons e tirando ideias do papel, e boa parte delas vira projeto aqui no GitHub. Se quiser trocar ideia sobre algum projeto, sugerir melhoria ou construir algo junto, fica à vontade para me chamar.
+Sou desenvolvedor Full Stack e gosto de me aventurar em desafios, aprendo desenvolvendo soluções, desde problemas pequenos do dia a dia até problemas maiores e mais gerais, e boa parte desses projetos está aqui no GitHub. Atualmente curso Ciência de Dados na UNIVESP e Análise e Desenvolvimento de Sistemas no UniSALESIANO, e sigo explorando principalmente integrações, APIs, mensageria e dados.
 
 ## Projetos
 
