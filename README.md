@@ -1,6 +1,6 @@
 # Rafael Sandrigo
 
-Oi, eu sou o Rafael, sou de Birigui/SP e gosto de construir coisas que resolvem problemas de verdade, seja no meu dia a dia ou no de outras pessoas. Sou filho de produtor orgânico e cresci perto do campo, então muita ideia minha acaba juntando tecnologia com o agro. Hoje curso Ciência de Dados na UNIVESP e ADS no UniSALESIANO, e no tempo livre fico mexendo no meu homelab, participando de hackathons e tirando ideias do papel, e boa parte delas vira projeto aqui no GitHub. Se quiser trocar ideia sobre algum projeto, sugerir melhoria ou construir algo junto, fica à vontade para me chamar.
+Fala pessoal, eu sou o Rafael, sou de Birigui/SP e gosto de construir coisas que resolvem problemas de verdade, seja no meu dia a dia ou no de outras pessoas. Sou filho de produtor orgânico e cresci perto do campo, então muita ideia minha acaba juntando tecnologia com o agro. Hoje curso Ciência de Dados na UNIVESP e ADS no UniSALESIANO, e no tempo livre fico mexendo no meu homelab, participando de hackathons e tirando ideias do papel, e boa parte delas vira projeto aqui no GitHub. Se quiser trocar ideia sobre algum projeto, sugerir melhoria ou construir algo junto, fica à vontade para me chamar.
 
 ## Projetos
 
