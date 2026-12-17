@@ -4,9 +4,9 @@ Oi, eu sou o Rafael, sou de Birigui/SP e gosto de construir coisas que resolvem 
 
 ## Projetos
 
-- **[Denguard](https://github.com/RafaelSandrigo/denguard)**: projeto que levamos para a final do Hack Brasil 2026 na trilha de Saúde, ajuda qualquer município a priorizar os setores onde concentrar o combate à dengue, feito com Laravel, React/TypeScript, PostgreSQL com PostGIS e um ETL em Python, e está no ar em [denguard.sandrigo.com.br](https://denguard.sandrigo.com.br).
+- **[Denguard](https://github.com/RafaelSandrigo/denguard)**: projeto que levamos para a final do Hack Brasil 2026 na trilha de Saúde, ajuda qualquer município a priorizar os setores onde concentrar o combate à dengue, feito com Laravel, React/TypeScript, PostgreSQL com PostGIS e um ETL em Python.
 - **[Whispering Call](https://github.com/RafaelSandrigo/whispering-call)**: criei para automatizar o pós-reunião, ele pega a gravação, transcreve com faster-whisper usando a GPU e gera a documentação com o Claude Code.
-- **[Sandrigo Gantt](https://github.com/RafaelSandrigo/sandrigo-gantt)**: um gerador de diagramas de Gantt com dependências entre tarefas e auto-agendamento, feito em React com TypeScript e rodando no meu homelab em [gantt.sandrigo.com.br](https://gantt.sandrigo.com.br).
+- **[Sandrigo Gantt](https://github.com/RafaelSandrigo/sandrigo-gantt)**: um gerador de diagramas de Gantt com dependências entre tarefas e auto-agendamento, feito em React com TypeScript e rodando no meu homelab.
 - **[PapaTicket](https://github.com/RafaelSandrigo/papaticket)**: sistema de venda de inscrições para corridas de rua, com API em Laravel e Sanctum e front em React, feito para a faculdade.
 
 ## Stack
